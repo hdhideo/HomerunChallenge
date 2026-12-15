@@ -2,24 +2,24 @@
   "schema_version": 1,
   "event_name": "HomerunChallenge",
   "target": 10000,
-  "total": 3530,
-  "remaining": 6470,
-  "achievement_rate": 35.3,
-  "data_through": "2026-12-14T23:59:59+09:00",
-  "updated_at": "2026-12-15T07:00:01+09:00",
+  "total": 3557,
+  "remaining": 6443,
+  "achievement_rate": 35.57,
+  "data_through": "2026-12-15T23:59:59+09:00",
+  "updated_at": "2026-12-16T07:00:02+09:00",
   "is_stale": false,
   "stores": [
     {
       "name": "岡山店",
-      "count": 1122
+      "count": 1143
     },
     {
       "name": "高松店",
-      "count": 752
+      "count": 754
     },
     {
       "name": "茨木店",
-      "count": 1656
+      "count": 1660
     }
   ]
 }
